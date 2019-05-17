@@ -12,6 +12,7 @@
 * Breadboard - $7.17
 * Disinfectant spray - $13.05
 * Plywood (2pcs) - $2.68
+
 **Total: $86.00**
 
 # The Central Console
@@ -22,4 +23,5 @@
 * 220 ohm resistor - $0.10
 * hook-up wires - negligible
 * breadboard - $7.17
+
 **Total: $36.97**
