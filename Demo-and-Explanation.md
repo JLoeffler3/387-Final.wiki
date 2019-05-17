@@ -13,5 +13,6 @@ When a dumbbell is removed from its Smart Rack, the signal changes from the Rack
 The central console is connected to each Smart Rack in the system by two wires, one an input pin to control the cleaning function of the two wires, and the other an output pin, which reads whether or not a dumbbell is currently on its rack.
 
 ### The LCD
-
+![LCD](https://github.com/JLoeffler3/387-Final/blob/master/lcd.PNG)
 ### The Keypad
+![Keypad](https://github.com/JLoeffler3/387-Final/blob/master/keypad.jpg)
