@@ -14,5 +14,11 @@ The central console is connected to each Smart Rack in the system by two wires, 
 
 ### The LCD
 ![LCD](https://github.com/JLoeffler3/387-Final/blob/master/lcd.PNG)
+
+The LCD setup is standard, and was set up following the instructions found here: [Arduino LCD]( https://www.arduino.cc/en/Tutorial/LiquidCrystalDisplay)
+When you set up the LCD, make sure to adjust the potentiometer so that the screen brightness is at an acceptable level for the environment the device is in. Here is what your circuit should look like (from LCD tutorial): ![LCD Circuit](https://github.com/JLoeffler3/387-Final/blob/master/lcdcircuit.PNG)
+
 ### The Keypad
-![Keypad](https://github.com/JLoeffler3/387-Final/blob/master/keypad.jpg)
+The 4x4 keypad was set up using the following instructions: ![Keypad](https://github.com/JLoeffler3/387-Final/blob/master/keypad.jpg)
+They keypad works off of a matrix, with 4 rows and columns of wires, with all of the columns set to high, and all rows set to low. When a button is pressed, the row and column now touch, causing the column to also switch to low. This lets it find the column the button was pressed in. It then switches all of the columns to low, and runs a high signal through each row, one at a time, waiting for it to find the correct row by detecting a high signal coming from the same column as before due to the pressed down connection.
+Here is what your circuit should look like (from Keypad tutorial):![Keypad Circuit](https://github.com/JLoeffler3/387-Final/blob/master/keypadcircuit.PNG)
